@@ -16,4 +16,4 @@ The largest contributor to this record level of bonus payments was the financial
 
 # How many people get bonuses, and how are these distributed? 
 
-![]((http://i.imgur.com/W76pVJP.png))
+![]([![1.png](https://s9.postimg.org/4dlig87hb/image.png)](https://postimg.org/image/9p0f0xtjv/))
