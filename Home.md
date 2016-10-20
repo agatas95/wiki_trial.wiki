@@ -6,3 +6,5 @@ Compilation of notes to go on the actual wiki. Can play around with structure an
 
 
 ![](https://www.onlinesupport.co.uk/wp-content/uploads/2016/07/City-of-London-birds-eye-view.jpg)
+
+#What if I add a new item or link? Does it automate a sidebar or any structure?
