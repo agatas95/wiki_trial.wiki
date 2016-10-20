@@ -8,7 +8,7 @@ Charity commision: charities report income/reciepts  → NCVO makes imputations 
 
 ## Wanted
 
-**Amounts (total). Look for multiple sources of data on this and try to reconcile.**
+###Amounts (total). Look for multiple sources of data on this and try to reconcile.
 * Survey data
     * (NCVO/CAF/ONS) Individual Giving survey series (Annual, 1987-present, in ONS omnibus/opinions);
     * Expenditure and Food Survey (Annual, for 30 years);
@@ -17,7 +17,7 @@ Charity commision: charities report income/reciepts  → NCVO makes imputations 
 * Reciepts of registered charities  through official filings;  other surveys on charities?
 * Official reported amounts through e.g., gift aid (lower bound).
 
-** Breakdowns**
+### Breakdowns
 
 * Types of charities (religious, poverty,  international,  medical, etc.);
 * Corporate giving (direct by corporations) versus personal giving;
