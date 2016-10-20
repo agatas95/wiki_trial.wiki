@@ -7,4 +7,4 @@
 
 * All figures are derived from the [Average Weekly Earnings Dataset](https://www.ons.gov.uk/employmentandlabourmarket/peopleinwork/earningsandworkinghours/datasets/averageweeklyearnings), part of the Labour market statistics release
     * AWE is calculated using the data collected in the [Monthly Wages and Salaries Survey (MWSS)](http://www.ons.gov.uk/ons/about-ons/get-involved/taking-part-in-a-survey/information-for-businesses/a-to-z-of-business-surveys/monthly-wages-and-salaries-survey/index.html), and is weighted to be representative of the Great Britain economy as a whole;
-    * MWSS can be accessed via [UKDS](https://discover.ukdataservice.ac.uk/catalogue/?sn=6702); (data [dictionary](http://doc.ukdataservice.ac.uk/doc/6702/mrdoc/pdf/6702_ukda_data_dictionary.pdf))
+    * MWSS can be accessed via [UKDS](https://discover.ukdataservice.ac.uk/catalogue/?sn=6702) (data [dictionary](http://doc.ukdataservice.ac.uk/doc/6702/mrdoc/pdf/6702_ukda_data_dictionary.pdf));
