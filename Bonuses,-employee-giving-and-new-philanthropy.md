@@ -1,0 +1,1 @@
+Compilation of notes to go on the actual wiki. Can play around with structure and such. May still look into other sources.
