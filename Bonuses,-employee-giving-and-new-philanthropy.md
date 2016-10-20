@@ -2,5 +2,5 @@ Compilation of notes to go on the actual wiki. Can play around with structure an
 
 # Contents
 1. [Bonuses and Incentive Compensation](https://github.com/agatas95/wiki_trial/wiki/Bonuses-and-incentive-compensation)
-
+2. [Employee Giving](https://github.com/agatas95/wiki_trial/wiki/Employee-Giving)
 ![](https://www.onlinesupport.co.uk/wp-content/uploads/2016/07/City-of-London-birds-eye-view.jpg)
