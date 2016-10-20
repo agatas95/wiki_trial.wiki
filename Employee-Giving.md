@@ -15,6 +15,17 @@ Charity commision: charities report income/reciepts  → NCVO makes imputations 
     * Helping Out (1x survey, recall last 4 weeks);
     * Also: Citizenship Survey… [activities],  The annual ‘Generosity Index’ of wealthy givers..... British Market      Research Board Consumer Surveys;
 * Reciepts of registered charities  through official filings;  other surveys on charities?
-* Official reported amounts through e.g., gift aid (lower bound)
+* Official reported amounts through e.g., gift aid (lower bound).
+
+** Breakdowns**
+
+* Types of charities (religious, poverty,  international,  medical, etc.);
+* Corporate giving (direct by corporations) versus personal giving;
+* Modes of donation (direct debit, cash, events, payroll giving, bequest, in-kind donations to charity shops…);
+* ‘Largest’ vs average givers;
+* Year to year differences;
+* Number of donots.
+
+
 
 
